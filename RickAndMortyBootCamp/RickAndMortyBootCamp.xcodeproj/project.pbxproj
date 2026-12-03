@@ -1,0 +1,583 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		94BE1A9530C1DFCB006869F0 /* Kingfisher in Frameworks */ = {isa = PBXBuildFile; productRef = 94BE1A9430C1DFCB006869F0 /* Kingfisher */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		94BE1A5630BF6403006869F0 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 94BE1A4030BF6401006869F0 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 94BE1A4730BF6401006869F0;
+			remoteInfo = RickAndMortyBootCamp;
+		};
+		94BE1A6030BF6403006869F0 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 94BE1A4030BF6401006869F0 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 94BE1A4730BF6401006869F0;
+			remoteInfo = RickAndMortyBootCamp;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		94BE1A4830BF6401006869F0 /* RickAndMortyBootCamp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = RickAndMortyBootCamp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		94BE1A5530BF6403006869F0 /* RickAndMortyBootCampTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = RickAndMortyBootCampTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		94BE1A5F30BF6403006869F0 /* RickAndMortyBootCampUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = RickAndMortyBootCampUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		94BE1A4A30BF6401006869F0 /* RickAndMortyBootCamp */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = RickAndMortyBootCamp;
+			sourceTree = "<group>";
+		};
+		94BE1A5830BF6403006869F0 /* RickAndMortyBootCampTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = RickAndMortyBootCampTests;
+			sourceTree = "<group>";
+		};
+		94BE1A6230BF6403006869F0 /* RickAndMortyBootCampUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = RickAndMortyBootCampUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		94BE1A4530BF6401006869F0 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				94BE1A9530C1DFCB006869F0 /* Kingfisher in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		94BE1A5230BF6403006869F0 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		94BE1A5C30BF6403006869F0 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		94BE1A3F30BF6401006869F0 = {
+			isa = PBXGroup;
+			children = (
+				94BE1A4A30BF6401006869F0 /* RickAndMortyBootCamp */,
+				94BE1A5830BF6403006869F0 /* RickAndMortyBootCampTests */,
+				94BE1A6230BF6403006869F0 /* RickAndMortyBootCampUITests */,
+				94BE1A4930BF6401006869F0 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		94BE1A4930BF6401006869F0 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				94BE1A4830BF6401006869F0 /* RickAndMortyBootCamp.app */,
+				94BE1A5530BF6403006869F0 /* RickAndMortyBootCampTests.xctest */,
+				94BE1A5F30BF6403006869F0 /* RickAndMortyBootCampUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		94BE1A4730BF6401006869F0 /* RickAndMortyBootCamp */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 94BE1A6930BF6403006869F0 /* Build configuration list for PBXNativeTarget "RickAndMortyBootCamp" */;
+			buildPhases = (
+				94BE1A4430BF6401006869F0 /* Sources */,
+				94BE1A4530BF6401006869F0 /* Frameworks */,
+				94BE1A4630BF6401006869F0 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				94BE1A4A30BF6401006869F0 /* RickAndMortyBootCamp */,
+			);
+			name = RickAndMortyBootCamp;
+			packageProductDependencies = (
+				94BE1A9430C1DFCB006869F0 /* Kingfisher */,
+			);
+			productName = RickAndMortyBootCamp;
+			productReference = 94BE1A4830BF6401006869F0 /* RickAndMortyBootCamp.app */;
+			productType = "com.apple.product-type.application";
+		};
+		94BE1A5430BF6403006869F0 /* RickAndMortyBootCampTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 94BE1A6C30BF6403006869F0 /* Build configuration list for PBXNativeTarget "RickAndMortyBootCampTests" */;
+			buildPhases = (
+				94BE1A5130BF6403006869F0 /* Sources */,
+				94BE1A5230BF6403006869F0 /* Frameworks */,
+				94BE1A5330BF6403006869F0 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				94BE1A5730BF6403006869F0 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				94BE1A5830BF6403006869F0 /* RickAndMortyBootCampTests */,
+			);
+			name = RickAndMortyBootCampTests;
+			packageProductDependencies = (
+			);
+			productName = RickAndMortyBootCampTests;
+			productReference = 94BE1A5530BF6403006869F0 /* RickAndMortyBootCampTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		94BE1A5E30BF6403006869F0 /* RickAndMortyBootCampUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 94BE1A6F30BF6403006869F0 /* Build configuration list for PBXNativeTarget "RickAndMortyBootCampUITests" */;
+			buildPhases = (
+				94BE1A5B30BF6403006869F0 /* Sources */,
+				94BE1A5C30BF6403006869F0 /* Frameworks */,
+				94BE1A5D30BF6403006869F0 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				94BE1A6130BF6403006869F0 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				94BE1A6230BF6403006869F0 /* RickAndMortyBootCampUITests */,
+			);
+			name = RickAndMortyBootCampUITests;
+			packageProductDependencies = (
+			);
+			productName = RickAndMortyBootCampUITests;
+			productReference = 94BE1A5F30BF6403006869F0 /* RickAndMortyBootCampUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		94BE1A4030BF6401006869F0 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1640;
+				LastUpgradeCheck = 1640;
+				TargetAttributes = {
+					94BE1A4730BF6401006869F0 = {
+						CreatedOnToolsVersion = 16.4;
+					};
+					94BE1A5430BF6403006869F0 = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = 94BE1A4730BF6401006869F0;
+					};
+					94BE1A5E30BF6403006869F0 = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = 94BE1A4730BF6401006869F0;
+					};
+				};
+			};
+			buildConfigurationList = 94BE1A4330BF6401006869F0 /* Build configuration list for PBXProject "RickAndMortyBootCamp" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 94BE1A3F30BF6401006869F0;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				94BE1A9330C1DFCB006869F0 /* XCRemoteSwiftPackageReference "Kingfisher" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 94BE1A4930BF6401006869F0 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				94BE1A4730BF6401006869F0 /* RickAndMortyBootCamp */,
+				94BE1A5430BF6403006869F0 /* RickAndMortyBootCampTests */,
+				94BE1A5E30BF6403006869F0 /* RickAndMortyBootCampUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		94BE1A4630BF6401006869F0 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		94BE1A5330BF6403006869F0 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		94BE1A5D30BF6403006869F0 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		94BE1A4430BF6401006869F0 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		94BE1A5130BF6403006869F0 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		94BE1A5B30BF6403006869F0 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		94BE1A5730BF6403006869F0 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 94BE1A4730BF6401006869F0 /* RickAndMortyBootCamp */;
+			targetProxy = 94BE1A5630BF6403006869F0 /* PBXContainerItemProxy */;
+		};
+		94BE1A6130BF6403006869F0 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 94BE1A4730BF6401006869F0 /* RickAndMortyBootCamp */;
+			targetProxy = 94BE1A6030BF6403006869F0 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		94BE1A6730BF6403006869F0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		94BE1A6830BF6403006869F0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		94BE1A6A30BF6403006869F0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.manojm.com.RickAndMortyBootCamp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		94BE1A6B30BF6403006869F0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.manojm.com.RickAndMortyBootCamp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		94BE1A6D30BF6403006869F0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.manojm.com.RickAndMortyBootCampTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/RickAndMortyBootCamp.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/RickAndMortyBootCamp";
+			};
+			name = Debug;
+		};
+		94BE1A6E30BF6403006869F0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.manojm.com.RickAndMortyBootCampTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/RickAndMortyBootCamp.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/RickAndMortyBootCamp";
+			};
+			name = Release;
+		};
+		94BE1A7030BF6403006869F0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.manojm.com.RickAndMortyBootCampUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = RickAndMortyBootCamp;
+			};
+			name = Debug;
+		};
+		94BE1A7130BF6403006869F0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.manojm.com.RickAndMortyBootCampUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = RickAndMortyBootCamp;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		94BE1A4330BF6401006869F0 /* Build configuration list for PBXProject "RickAndMortyBootCamp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				94BE1A6730BF6403006869F0 /* Debug */,
+				94BE1A6830BF6403006869F0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		94BE1A6930BF6403006869F0 /* Build configuration list for PBXNativeTarget "RickAndMortyBootCamp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				94BE1A6A30BF6403006869F0 /* Debug */,
+				94BE1A6B30BF6403006869F0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		94BE1A6C30BF6403006869F0 /* Build configuration list for PBXNativeTarget "RickAndMortyBootCampTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				94BE1A6D30BF6403006869F0 /* Debug */,
+				94BE1A6E30BF6403006869F0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		94BE1A6F30BF6403006869F0 /* Build configuration list for PBXNativeTarget "RickAndMortyBootCampUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				94BE1A7030BF6403006869F0 /* Debug */,
+				94BE1A7130BF6403006869F0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		94BE1A9330C1DFCB006869F0 /* XCRemoteSwiftPackageReference "Kingfisher" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/onevcat/Kingfisher.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 8.0.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		94BE1A9430C1DFCB006869F0 /* Kingfisher */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 94BE1A9330C1DFCB006869F0 /* XCRemoteSwiftPackageReference "Kingfisher" */;
+			productName = Kingfisher;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 94BE1A4030BF6401006869F0 /* Project object */;
+}
